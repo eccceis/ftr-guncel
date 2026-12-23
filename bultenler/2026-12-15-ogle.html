@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FTR Güncel – 15 Aralık 2026 Öğle</title>
+<meta name="claude:search" content="Fiziksel tıp ve rehabilitasyon uzmanları için günlük literatür bülteni. Yeni kılavuzlar, sistematik derlemeler ve randomize çalışmalar renkli klinik mesaj kutularıyla kartlar hâlinde listelenir. Katman, alan ve mesaj türüne göre filtrelenebilir ve sayfa içinde aranabilir.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --bg:#f3f5f6; --surface:#ffffff; --fg:#17242b; --muted:#5a6b73; --line:#d6dee2; --accent:#0e6b74;
+  --yap-bg:#e3f4e8; --yap-fg:#145c2c; --yapma-bg:#fbe5e3; --yapma-fg:#8c1d14;
+  --dus-bg:#e3eefb; --dus-fg:#1a4a86; --deg-bg:#eceff1; --deg-fg:#3c4a52; --bil-bg:#fbf3d6; --bil-fg:#6b5300;
+  --chg-bg:#f5f1fa; --chg-line:#7b5ea7; --once:#7d8a91;
+  --f-display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11181c; --surface:#182227; --fg:#e4ecef; --muted:#9aabb3; --line:#2c3a41; --accent:#5cc3cc;
+  --yap-bg:#173524; --yap-fg:#9ee2b3; --yapma-bg:#3d1c1a; --yapma-fg:#f4aaa2;
+  --dus-bg:#182c45; --dus-fg:#a8c9f4; --deg-bg:#253037; --deg-fg:#c3cfd5; --bil-bg:#3a3214; --bil-fg:#f0d77c;
+  --chg-bg:#231d2e; --chg-line:#b49ae0; --once:#8d9aa1; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11181c; --surface:#182227; --fg:#e4ecef; --muted:#9aabb3; --line:#2c3a41; --accent:#5cc3cc;
+  --yap-bg:#173524; --yap-fg:#9ee2b3; --yapma-bg:#3d1c1a; --yapma-fg:#f4aaa2;
+  --dus-bg:#182c45; --dus-fg:#a8c9f4; --deg-bg:#253037; --deg-fg:#c3cfd5; --bil-bg:#3a3214; --bil-fg:#f0d77c;
+  --chg-bg:#231d2e; --chg-line:#b49ae0; --once:#8d9aa1; color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 var(--f-body);overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-block:max(20px,env(safe-area-inset-top,0px)) max(48px,env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0}
+h1{font-size:2rem;letter-spacing:-.01em}
+h2{font-size:1.35rem;display:flex;align-items:baseline;gap:10px}
+h2 .n{font-family:var(--f-mono);font-size:.95rem;color:var(--muted)}
+h4{margin:12px 0 2px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+p{margin:0}
+.kunye{display:flex;flex-direction:column;gap:6px;border-bottom:2px solid var(--fg);padding-bottom:14px}
+.eyebrow{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.window{color:var(--muted);font-size:.9rem}
+.counts{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-size:.9rem}
+.counts b{font-size:1.15rem;color:var(--fg)}
+.counts span{color:var(--muted)}
+.today{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.today h2{font-size:1.1rem;margin-bottom:8px}
+.today ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.today a{color:var(--fg);text-decoration:none;display:flex;gap:8px;align-items:baseline}
+.today a:hover{text-decoration:underline}
+.today .none{margin-top:10px;color:var(--muted);font-size:.9rem}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:8px;display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.filters input,.filters select{font:inherit;font-size:16px;color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 8px;min-width:0;min-height:40px}
+.filters input[type=search]{flex:1 1 200px}
+.filters label{display:flex;align-items:center;gap:6px;font-size:.9rem}
+section{display:flex;flex-direction:column;gap:12px}
+.lead{color:var(--muted);font-size:.92rem}
+.grp{font-size:1rem;color:var(--muted);margin-top:8px;display:flex;gap:8px;align-items:baseline}
+.grp span{font-family:var(--f-mono);font-size:.85rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card.L1{border:2px solid var(--accent)}
+.card h3{font-size:1.12rem;line-height:1.3}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.78rem}
+.chip{border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--muted)}
+.chip.area{color:var(--accent);border-color:var(--accent)}
+.chip.reg{color:var(--yapma-fg);border-color:var(--yapma-fg)}
+.src{color:var(--muted);font-size:.82rem}
+.msg{border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px;font-size:.98rem}
+.msg .lbl{font-family:var(--f-display);font-weight:700;letter-spacing:.03em;font-size:.95rem}
+.m-yap{background:var(--yap-bg);color:var(--yap-fg)}
+.m-yapma{background:var(--yapma-bg);color:var(--yapma-fg)}
+.m-dus{background:var(--dus-bg);color:var(--dus-fg)}
+.m-degistirme{background:var(--deg-bg);color:var(--deg-fg)}
+.m-bilgi{background:var(--bil-bg);color:var(--bil-fg)}
+.m-chg{background:var(--chg-bg);color:var(--chg-line)}
+.msg p{color:var(--fg)}
+.mini{display:inline-block;border-radius:4px;padding:0 5px;margin-right:6px;font-size:.85rem;line-height:1.5}
+.items{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.foot{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.l3{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.card3{padding:10px 0;border-bottom:1px solid var(--line);font-size:.93rem;overflow-wrap:anywhere}
+.found{color:var(--fg)}
+.lk{font-size:.8rem}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.empty b{font-family:var(--f-display);font-size:1.05rem}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+summary{cursor:pointer;font-family:var(--f-display);font-weight:600}
+details ul{margin:10px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:.9rem;overflow-wrap:anywhere}
+.note{font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:8px}
+.note ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px}
+.note b{color:var(--fg)}
+.attr{font-size:.85rem;color:var(--muted);border-top:2px solid var(--fg);padding-top:12px}
+@media (max-width:480px){h1{font-size:1.6rem}}
+</style></head><body><p style="margin:12px 16px;font:14px system-ui"><a href="../index.html#bultenler">← FTR Güncel ana sayfa</a></p>
+<div class="wrap">
+<header class="kunye">
+<span class="eyebrow">FTR Güncel · Öğle bülteni · 12:30</span>
+<h1>15 Aralık 2026, Salı</h1>
+<p class="window">PubMed giriş tarihi (edat) 14–15 Aralık 2026 · ClinicalTrials.gov'da sonuçları 14 Aralık 2026'dan itibaren ilk kez yayımlanan girişimsel çalışmalar · kurum siteleri ve web kaynakları son 36 saat · 14 Aralık Öğle ve 13 Aralık Öğle bültenlerinde yer alanlar çıkarıldı</p>
+<div class="counts">
+<span><b>0</b> kılavuz/tedavi değişikliği</span>
+<span><b>27</b> SR/RKÇ</span>
+<span><b>1</b> yeni çalışma sonucu</span>
+<span><b>9</b> diğer</span>
+<span><b>0</b> değişen öneri</span>
+</div>
+</header>
+
+<section class="today" aria-labelledby="t-today">
+<h2 id="t-today">Günün klinik mesajları</h2>
+<ul>
+<li><a href="#c-43186244"><span class="mini m-degistirme">⏸</span>Orta ayak osteoartritinde hazır kalıplı ark destekli tabanlık, düz sahte tabanlığa göre 12. haftada ağrıyı azaltmadı ve hafif yan etkileri yaklaşık üç kat artırdı; bu tabanlığı ağrı tedavisi olarak rutin vermeyin.</a></li>
+<li><a href="#c-43182302"><span class="mini m-dus">➕</span>İnme sonrası üst ekstremite motor kaybında robotik dış iskelet eğitimi subakut dönemde Fugl-Meyer puanını konvansiyonel tedaviye göre yaklaşık 5 puan daha fazla artırdı, kronik dönemde ise belirgin yarar sağlamadı; cihazı özellikle subakut hastada bir seçenek olarak düşünebilirsiniz.</a></li>
+<li><a href="#c-43181811"><span class="mini m-dus">➕</span>İnme sonrası alt ekstremite rehabilitasyonunda yürüme hızı için fonksiyonel elektrik stimülasyonu, denge için ayna tedavisi ve genel motor işlev için robot yardımlı yürüme eğitimi öne çıktı, ancak kanıtın kesinliği çok düşük ile orta arasındadır.</a></li>
+<li><a href="#c-43182801"><span class="mini m-dus">➕</span>Beyin sapı enfarktüsü sonrası disfajide yutma rehabilitasyonuna eklenen 2 haftalık transkraniyal doğru akım uyarımı, sahte uyarıma göre yutma puanını 2,55 puan daha fazla artırdı; 58 hastalık tek bir çalışma olduğu için bunu yalnızca bir seçenek olarak düşünün.</a></li>
+<li><a href="#c-43186898"><span class="mini m-dus">➕</span>Total diz protezinden sonra 6 günlük ağızdan metilprednizolon azaltma tedavisi ilk hafta ağrıyı ve opioid kullanımını azalttı ve 6–10. haftada diz fleksiyonunu 14 derece daha fazla artırdı; plasebo kontrolü olmayan tek bir çalışma olduğundan ortopedi ekibiyle birlikte düşünülebilir.</a></li>
+</ul>
+<p class="none">Bu pencerede pratiği değiştiren bir yayın yok. Yeni kılavuz, düzenleyici karar ya da SUT değişikliği saptanmadı ve ✅ YAP ya da ❌ YAPMA etiketi alacak güçte bir sistematik derleme veya randomize çalışma çıkmadı.</p>
+</section>
+<div id="ftr-rest" style="display:contents"><p>Bültenin devamı yükleniyor…</p></div>
+<script type="text/plain" id="ftr-js">
+{
+  const q=document.getElementById('q'),fl=document.getElementById('fl'),fa=document.getElementById('fa'),fm=document.getElementById('fm'),fc=document.getElementById('fc');
+  const items=[].slice.call(document.querySelectorAll('.card,.card3'));
+  const norm=s=>(s||'').toLocaleLowerCase('tr');
+  const run=()=>{
+    const t=norm(q.value.trim()),L=fl.value,A=fa.value,M=fm.value,C=fc.checked;
+    items.forEach(el=>{
+      const ok=(!L||el.dataset.layer===L)&&(!A||el.dataset.area===A)&&(!M||el.dataset.msg===M)&&(!C||el.dataset.change==='evet')&&(!t||norm(el.textContent).indexOf(t)>-1);
+      el.hidden=!ok;
+    });
+    document.querySelectorAll('h3.grp').forEach(h=>{
+      let n=h.nextElementSibling,any=false;
+      if(n&&n.tagName==='UL'){any=[].some.call(n.children,c=>!c.hidden);}
+      else if(n&&n.classList.contains('card')){while(n&&n.classList.contains('card')){if(!n.hidden)any=true;n=n.nextElementSibling;}}
+      else{any=!L&&!A&&!M&&!C&&!t;}
+      h.hidden=!any;
+    });
+  };
+  [q,fl,fa,fm,fc].forEach(e=>{e.addEventListener('input',run);e.addEventListener('change',run);});
+}
+</script>
+<script>
+(async()=>{const r=document.getElementById('ftr-rest'),P=["parca/2026-12-15-ogle-1.html", "parca/2026-12-15-ogle-2.html"];
+try{const t=await Promise.all(P.map(async u=>{const x=await fetch(u);if(!x.ok)throw new Error(x.status);return x.text()}));
+r.innerHTML=t.join('');const s=document.createElement('script');s.textContent=document.getElementById('ftr-js').textContent;document.body.appendChild(s);
+if(location.hash){const e=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(e)e.scrollIntoView()}}
+catch(e){r.innerHTML='<p>Bültenin devamı yüklenemedi. Lütfen sayfayı yenileyin.</p>'}})();
+</script>
+</body></html>
